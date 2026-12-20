@@ -11,6 +11,12 @@ from the in-app switcher.
 [![Latest release](https://img.shields.io/github/v/release/wahyu6070/zimux?label=download)](https://github.com/wahyu6070/zimux/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+## Screenshot
+
+<p align="center">
+  <img src="screenshots/terminal.jpg" alt="zimux terminal running uname -a as root" width="300">
+</p>
+
 ---
 
 ## Download
