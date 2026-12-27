@@ -10,10 +10,10 @@ browser, a gallery and more, all in one app. No ads, no account, no analytics.
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 <p align="center">
-  <img src="screenshots/terminal.jpg" alt="Terminal running uname -a as root" width="190">
-  <img src="screenshots/ubuntu.png" alt="Ubuntu in a tab of the terminal" width="190">
-  <img src="screenshots/home.png" alt="Dashboard of the file manager" width="190">
-  <img src="screenshots/editor.png" alt="Code editor with a Python file" width="190">
+  <img src="screenshots/terminal.jpg" alt="Terminal running uname -a as root" width="24%">
+  <img src="screenshots/ubuntu.png" alt="Ubuntu in a tab of the terminal" width="24%">
+  <img src="screenshots/home.png" alt="Dashboard of the file manager" width="24%">
+  <img src="screenshots/editor.png" alt="Code editor with a Python file" width="24%">
 </p>
 
 ---
