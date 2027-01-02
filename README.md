@@ -56,7 +56,7 @@ The phone's storage is at `/sdcard` in all of them.
 - **Tabs**, each with a session of its own. Hold one to name, move or close it
 - **The keys that a phone's keyboard lacks**: Esc, Ctrl, Alt, Tab, arrows, Home, End, PgUp and PgDn. They go on while you hold them, and can be turned off
 - **Hand over files**: a key opens your pictures, videos and files. Pick one or many, edit pictures first, and paste their paths. Handy for tools that look at pictures
-- **How the phone is doing**: processor, memory and storage at a tap
+- **How the phone is doing**: processor, memory, swap, storage and how fast the internet is just now, at a tap
 - Pinch to change the size of the text. Links can be tapped, and programs can notify you
 - "Open root folder" shows the files of Ubuntu in the file manager
 - `zix-open <file or link>` opens it on the phone
@@ -77,12 +77,12 @@ The phone's storage is at `/sdcard` in all of them.
 | | |
 |---|---|
 | **File manager** | Tabs, search, renaming many files at once, a recycle bin, checksums. Copying, moving and extracting go on in the background. `Android/data` with root, Shizuku, or Android's own permission where it still gives it |
-| **Archives** | Look into them like folders. Extract ZIP, RAR, 7z, TAR and more, create most of them |
-| **Private folder** | Encrypted (AES-256), opened with a PIN, a pattern, a password or a fingerprint. [Cryptomator](https://cryptomator.org) opens it on a computer |
+| **Archives** | Look into them like folders, and change what is in them. Extract ZIP, RAR, 7z, TAR, ISO and more, create most of them, ZIP and 7z with a password if you like |
+| **Private folder** | Encrypted (AES-256), opened with a PIN, a pattern, a password or a fingerprint. [Cryptomator](https://cryptomator.org) opens it on a computer. Any folder can be made one |
 | **Code editor** | Colors for many languages, completion, hints, minimap, format code |
-| **Text editor** | For plain text, whatever it is written in |
+| **Text editor** | For plain text, whatever it is written in, with the open files in tabs |
 | **Browser** | Tabs, bookmarks, incognito, ad blocker, translate, desktop mode, view source, secure DNS |
-| **Gallery, image editor, video player** | Crop, filters, brush, text, shapes and emoji |
+| **Gallery, image editor, video player** | Crop, filters, brush, text, shapes and emoji. Set as wallpaper. Films with subtitles and an equalizer |
 | **PDF and HTML viewer** | Documents and pages, without another app |
 
 They all are in the switcher, so you go from one to the other as you like.
@@ -90,9 +90,11 @@ They all are in the switcher, so you go from one to the other as you like.
 ### Addons
 
 Small APKs that add to the app. Install them from **Settings > Addons**, where each can be turned on and off:
-[Git](https://github.com/zixchiver/git-zixchiver-addon), [SSH](https://github.com/zixchiver/ssh-zixchiver-addon) (the files of your servers),
-[USB](https://github.com/zixchiver/usb-zixchiver-addon) (NTFS, exFAT, FAT32 and EXT4 without root) and
-[Markdown Viewer](https://github.com/zixchiver/markdown-viewer-zixchiver-addon). All of them: [zixchiver/addons](https://github.com/zixchiver/addons)
+[Debian](https://github.com/zixchiver/debian-zixchiver-addon) (for the terminal, beside Ubuntu), [Git](https://github.com/zixchiver/git-zixchiver-addon),
+[SSH](https://github.com/zixchiver/ssh-zixchiver-addon) (the files of your servers), [USB](https://github.com/zixchiver/usb-zixchiver-addon) (NTFS, exFAT, FAT32 and EXT4 without root),
+[Gofile](https://github.com/zixchiver/gofile-zixchiver-addon), [Apktool](https://github.com/zixchiver/apktool-zixchiver-addon), [Codecs](https://github.com/zixchiver/codecs-zixchiver-addon) (the sound of films that
+many phones can't play), [eBook Reader](https://github.com/zixchiver/ebook-reader-zixchiver-addon), [SQLite Editor](https://github.com/zixchiver/sqlite-editor-zixchiver-addon),
+[Font Viewer](https://github.com/zixchiver/font-viewer-zixchiver-addon) and [Markdown Viewer](https://github.com/zixchiver/markdown-viewer-zixchiver-addon). All of them: [zixchiver/addons](https://github.com/zixchiver/addons)
 
 ### Languages and looks
 
